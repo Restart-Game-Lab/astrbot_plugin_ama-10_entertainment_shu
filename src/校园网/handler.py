@@ -20,7 +20,7 @@ CAMPUS_NETWORK_TEXT = """上海大学校园网提供以下服务
     上海大学与eduroam基金会合作搭建，为高等教育和研究机构提供全球漫游网络服务。
     登录用户名为"2612xxxx@sdvip.shu.edu.cn"(学号8位数字)，登录密码为学校统一账户密码。
     注意：上海大学校内的 eduroam 仅供校外来访人员使用；本校用户可在访问其他高校或科研单位时使用自己的账户。
-    详细信息参见： https://eduroam.org
+    检测账户是否可以访问： https://analysis.eduroam.edu.cn/checkc/pkudetection
 
 2. 有线网络
     有线网络通过学校住宿区域预留网口接入
