@@ -7,7 +7,6 @@ main.py - AMA-10 Entertainment Shu 插件主文件
   handler.py -> 将 handler 产出的文本+图片合并为同一条消息链发送。
 
 当前命令:
-  /群号大全  → src/群号大全/handler.py
   /校历      → src/校历/handler.py
   /落姬坡    → src/落姬坡/handler.py
   /醉萌亭记  → src/醉萌亭记/handler.py
@@ -61,7 +60,6 @@ MOE_COUNTER_URL = "https://count.getloli.com/@ama_10_entertainment_shu"
 
 # 命令 -> src/ 下的命令文件夹 映射:新增命令时在此注册新文件夹即可
 COMMAND_DIRS: dict[str, str] = {
-    "group_list": "群号大全",  # /群号大全
     "school_calendar": "校历",  # /校历
     "luo_ji_po": "落姬坡",  # /落姬坡
     "zui_meng_ting_ji": "醉萌亭记",  # /醉萌亭记
@@ -164,12 +162,6 @@ class Main(Star):
 
     def __init__(self, context: Context):
         super().__init__(context)
-
-    @filter.command("群号大全")
-    async def group_list(self, event: AstrMessageEvent):
-        """发送群号大全"""
-        async for item in self._dispatch(event, COMMAND_DIRS["group_list"]):
-            yield item
 
     @filter.command("校历")
     async def school_calendar(self, event: AstrMessageEvent):
