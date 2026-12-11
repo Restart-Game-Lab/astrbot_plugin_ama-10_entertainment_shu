@@ -31,4 +31,4 @@ CAMPUS_NETWORK_TEXT = """上海大学校园网提供以下服务
 
 async def handle(event):
     """发送校园网接入说明, 保留换行, 格式与其他命令一致(内容 + 日期行)。"""
-    yield f"\u200b{CAMPUS_NETWORK_TEXT}\n\n[2026/8/30]"
+    yield f"\u200b{CAMPUS_NETWORK_TEXT}\n\n[2026/12/11]"
